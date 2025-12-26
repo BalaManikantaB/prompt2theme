@@ -33,3 +33,57 @@ button {
   border-radius: var(--radius);
   cursor: pointer;
 }
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button:focus,
+input:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  margin-top: 0.5rem;
+  font-family: var(--font);
+}
+
+.success {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.warning {
+  color: #f97316;
+  font-weight: 600;
+}
+
+* {
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease,
+    border-radius 0.35s ease;
+}
+
+@media (max-width: 600px) {
+  .app-container {
+    padding: 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+}

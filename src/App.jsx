@@ -1,22 +1,18 @@
-// src/App.jsx
 import PromptInput from "./components/PromptInput";
 import ThemeControls from "./components/ThemeControls";
+import Preview from "./components/Preview";
 
 export default function App() {
   return (
     <div className="app-container">
       <h1>Prompt2Theme ✨</h1>
-      <p>Switch UI themes dynamically using design tokens.</p>
+      <p>
+        Describe a theme and watch the UI transform instantly.
+      </p>
 
+      <PromptInput />
       <ThemeControls />
-
-      <div className="card">
-        <h3>Preview Card</h3>
-        <p>
-          This card updates automatically when the theme changes.
-        </p>
-        <button>Primary Action</button>
-      </div>
+      <Preview />
     </div>
   );
 }
