@@ -1,13 +1,14 @@
 // src/App.jsx
 import PromptInput from "./components/PromptInput";
+import ThemeControls from "./components/ThemeControls";
 
 export default function App() {
   return (
     <div className="app-container">
       <h1>Prompt2Theme ✨</h1>
-      <p>Generate beautiful UI themes from natural language prompts.</p>
+      <p>Switch UI themes dynamically using design tokens.</p>
 
-      <PromptInput />
+      <ThemeControls />
 
       <div className="card">
         <h3>Preview Card</h3>
