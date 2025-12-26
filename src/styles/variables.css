@@ -1,0 +1,9 @@
+/* src/styles/variables.css */
+:root {
+  --primary: #6366f1;
+  --background: #f9fafb;
+  --text: #111827;
+  --card: #ffffff;
+  --radius: 12px;
+  --font: Inter, system-ui, sans-serif;
+}
